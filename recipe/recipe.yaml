@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.0"
+  version: "3.11.0"
 
 package:
   name: types-aiobotocore-logs
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-aiobotocore-logs/types_aiobotocore_logs-${{ version }}.tar.gz
-  sha256: 6dc36b757dbbe395595d9e9a0d1695cc6f8bde643ac22ed1e77e5d1e3411bb35
+  sha256: 1998e27c2620574bf58224d186f081d7d1410e73555b5fe2f9851279f35cf421
 
 build:
   number: 0
